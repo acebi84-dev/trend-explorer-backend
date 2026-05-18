@@ -1,1 +1,1 @@
-# no external dependencies, using stdlib only
+requests==2.31.0
