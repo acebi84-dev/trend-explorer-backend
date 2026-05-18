@@ -92,5 +92,5 @@ if __name__ == "__main__":
     print(f"  Çalışıyor: http://localhost:{PORT}")
     print(f"  Durdurmak için: Ctrl + C")
     print(f"")
-    httpd = HTTPServer(("localhost", PORT), Handler)
+    httpd = HTTPServer(("0.0.0.0", PORT), Handler)
     httpd.serve_forever()
